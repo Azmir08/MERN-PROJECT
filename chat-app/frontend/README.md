@@ -1,0 +1,7 @@
+# NPM package
+
+- react-router-dom
+- react-hot-toast
+- axios
+- zustand
+- lucide-react
